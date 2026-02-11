@@ -1,0 +1,14 @@
+prefix: "&9* "
+only-player: "%prefix%&4Только игрок может использовать эту команду."
+player-not-found: "%prefix%&4Игрок не найден!"
+no-permission: "%prefix%&4У вас недостаточно прав для использование этой команды"
+
+# Freeze
+frozen-target: "%prefix%&2Вы заморожены!"
+frozen-sender: "%prefix%&2Игрок %player% заморожен."
+invalid-freeze-usage: "%prefix%&4Команда должна иметь вид /freeze <имя игрока>"
+
+# Unfreeze
+unfrozen-target: "%prefix%&2Вы разморожены!"
+unfrozen-sender: "%prefix%&2Игрок %player% разморожен."
+invalid-unfreeze-usage: "%prefix%&4Команда должна иметь вид /unfreeze <имя игрока>"

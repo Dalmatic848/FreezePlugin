@@ -1,0 +1,28 @@
+main: dalmatic.FreezePlugin
+version: 4.0
+name: FreezePlugin
+author: Dalmatic
+api-version: 1.21
+
+commands:
+  freeze:
+    usage: /freeze <player>
+    description: Заморозить игрока
+    permission: FreezePlugin.freeze
+    
+  unfreeze:
+    usage: /unfreeze <player>
+    description: Разморозить игрока
+    permission: FreezePlugin.unfreeze
+    
+  freezereload:
+    description: Reload messages
+    permission: FreezePlugin.reload
+
+permissions:
+  FreezePlugin.freeze:
+    default: op
+  FreezePlugin.unfreeze:
+    default: op
+  FreezePlugin.reload:
+    default: op

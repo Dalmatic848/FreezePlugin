@@ -1,0 +1,8 @@
+target/
+**/target/
+.vscode/
+**/.vscode/
+*.jar
+*.iml
+.idea/
+*.log
